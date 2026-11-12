@@ -246,11 +246,6 @@ lang: cn
         <span class="patent-meta">专利号：ZL202610957801.X | 授权公告号：CN122493415B | 授权日：2026-08-28</span>
     </li>
     <li>
-        <span class="patent-title">支持椭圆曲线点乘的可编程硬件架构</span>
-        <span class="patent-authors"><strong>杨坤</strong>，李兆渊，任奎</span>
-        <span class="patent-meta">专利号：ZL202611048254.X | 授权公告号：CN122548805A | 授权日：2026-08-31</span>
-    </li>
-    <li>
         <span class="patent-title">无线通信设备启动阶段多维动态外设安全验证方法和系统</span>
         <span class="patent-authors">傅凌，李思思，刘孟奇， <strong>杨坤</strong>，王帆，任奎，朱琦，韦尔康，田宇宁，韩璇，曹天浩</span>
         <span class="patent-meta">专利号：ZL202610772429.5 | 授权公告号：CN122310513B | 授权日：2026-09-18</span>
@@ -264,7 +259,17 @@ lang: cn
         <span class="patent-title">基于特征碎片化的对抗补丁生成方法、装置、设备及存储介质</span>
         <span class="patent-authors">陈媛芳，陈潇涵，郑梦婷，张明君，陈林健，罗宇阳，<strong>杨坤</strong></span>
         <span class="patent-meta">专利号：ZL202610925213.8 | 授权公告号：CN122453954B | 授权日：2026-10-09</span>
-    </li>    
+    </li>  
+    <li>
+        <span class="patent-title">支持椭圆曲线点乘的可编程硬件架构</span>
+        <span class="patent-authors"><strong>杨坤</strong>，李兆渊，任奎</span>
+        <span class="patent-meta">专利号：ZL202611048254.X | 授权公告号：CN122548805B | 授权日：2026-10-20</span>
+    </li>  
+    <li>
+        <span class="patent-title">模运算方法、装置及计算机设备</span>
+        <span class="patent-authors">任奎，<strong>杨坤</strong>，李兆渊</span>
+        <span class="patent-meta">专利号：ZL202611329773.3 | 授权公告号：CN122861724A | 授权日：2026-11-02</span>
+    </li>  
 </ul>
 
 ## 软著
