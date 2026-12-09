@@ -237,43 +237,58 @@ lang: en
     </li>
     <li>
         <span class="patent-title">A Method for Evaluating the Security of Out-of-Band Data Storage Modes in Firmware</span>
-        <span class="patent-authors"><strong>Kun Yang</strong>, Jingdian Ming; Kui Ren; Shenye Fu; Yulin Tang;</span>
+        <span class="patent-authors"><strong>Kun Yang</strong>, Jingdian Ming, Kui Ren, Shenye Fu, Yulin Tang</span>
         <span class="patent-meta">Chinese Patent Number: ZL202311650565.X | Authorization Announcement Number: CN117648722B | Granted: 2026-07-17</span>
     </li>
     <li>
         <span class="patent-title">A Secure Boot Startup Method and Device</span>
-        <span class="patent-authors"><strong>Kun Yang</strong>, Jingdian Ming; Kui Ren</span>
+        <span class="patent-authors"><strong>Kun Yang</strong>, Jingdian Ming, Kui Ren</span>
         <span class="patent-meta">Chinese Patent Number: ZL202310150459.9 | Authorization Announcement Number: CN116340950B | Granted: 2026-08-25</span>
     </li>
     <li>
         <span class="patent-title">Physical Adversarial Sample Generation Method for Autonomous Driving Perception Systems</span>
-        <span class="patent-authors">Yuanfang Chen; Xiaohan Chen; Linjian Chen; Mingjun Zhang; <strong>Kun Yang</strong></span>
+        <span class="patent-authors">Yuanfang Chen, Xiaohan Chen, Linjian Chen, Mingjun Zhang, <strong>Kun Yang</strong></span>
         <span class="patent-meta">Chinese Patent Number: ZL202610957801.X | Authorization Announcement Number: CN122493415B | Granted: 2026-08-28</span>
     </li>
     <li>
         <span class="patent-title">Method and System for Multi-Dimensional Dynamic Peripheral Security Verification During the Startup Phase of Wireless Communication Devices</span>
-        <span class="patent-authors">Ling Fu; Sisi Li; Mengqi Liu; <strong>Kun Yang</strong>; Fan Wang; Kui Ren; Qi Zhu; Erkang Wei; Yuning Tian; Xuan Han; Tianhao Cao</span>
+        <span class="patent-authors">Ling Fu, Sisi Li, Mengqi Liu, <strong>Kun Yang</strong>, Fan Wang, Kui Ren, Qi Zhu, Erkang Wei, Yuning Tian, Xuan Han, Tianhao Cao</span>
         <span class="patent-meta">Chinese Patent Number: ZL202610772429.5 | Authorization Announcement Number: CN122310513B | Granted: 2026-09-18</span>
     </li>
     <li>
         <span class="patent-title">Method and Apparatus for Driving Trajectory Risk Analysis</span>
-        <span class="patent-authors"><strong>Kun Yang</strong>; Buyi Lv; Kui Ren</span>
+        <span class="patent-authors"><strong>Kun Yang</strong>, Buyi Lv, Kui Ren</span>
         <span class="patent-meta">Chinese Patent Number: ZL202610942923.1 | Authorization Announcement Number:  CN122472231B | Granted: 2026-10-09</span>
     </li>
     <li>
         <span class="patent-title">Adversarial Patch Generation Method, Apparatus, Device, and Storage Medium Based on Feature Fragmentation</span>
-        <span class="patent-authors">Yuanfang Chen; Xiaohan Chen; Mengting Zheng; Mingjun Zhang; Linjian Chen; Yuyang Luo; <strong>Kun Yang</strong></span>
+        <span class="patent-authors">Yuanfang Chen, Xiaohan Chen, Mengting Zheng, Mingjun Zhang, Linjian Chen, Yuyang Luo, <strong>Kun Yang</strong></span>
         <span class="patent-meta">Chinese Patent Number: ZL202610925213.8 | Authorization Announcement Number: CN122453954B | Granted: 2026-10-09</span>
     </li>
     <li>
         <span class="patent-title">Programmable Hardware Architecture Supporting Elliptic Curve Point Multiplication</span>
-        <span class="patent-authors"><strong>Kun Yang</strong>, Zhaoyuan Li; Kui Ren</span>
+        <span class="patent-authors"><strong>Kun Yang</strong>, Zhaoyuan Li, Kui Ren</span>
         <span class="patent-meta">Chinese Patent Number: ZL202611048254.X | Authorization Announcement Number: CN122548805B | Granted: 2026-10-20</span>
     </li>
     <li>
         <span class="patent-title">Modular Operation Method, Apparatus, and Computer Device</span>
-        <span class="patent-authors"><strong>Kui Ren; Kun Yang</strong>, Zhaoyuan Li</span>
+        <span class="patent-authors">Kui Ren, <strong>Kun Yang</strong>, Zhaoyuan Li</span>
         <span class="patent-meta">Chinese Patent Number: ZL202611329773.3 | Authorization Announcement Number: CN122861724A | Granted: 2026-11-02</span>
+    </li>
+    <li>
+        <span class="patent-title">A Low-Resource-Consumption AES-GCM Authenticated Encryption Method and Apparatus</span>
+        <span class="patent-authors"><strong>Kun Yang</strong>, Zhaoyuan Li, Xiangkun Yu, Kui Ren</span>
+        <span class="patent-meta">Chinese Patent Number: ZL202610094086.1 | Authorization Announcement Number: CN121567296A | Granted: 2026-11-09</span>
+    </li>
+    <li>
+        <span class="patent-title">A Seed-Scenario-Based Safety Evaluation Method and System for Autonomous Driving Simulation</span>
+        <span class="patent-authors">Fangfang Wang, <strong>Kun Yang</strong>, Kui Ren</span>
+        <span class="patent-meta">Chinese Patent Number: ZL202611317559.6 | Authorization Announcement Number: CN122818744A | Granted: 2026-11-13</span>
+    </li>
+    <li>
+        <span class="patent-title">Cache Miss Fill Method and System, Computer Device, and Storage Medium</span>
+        <span class="patent-authors"><strong>Kun Yang</strong>, Junhao Chen, Kui Ren</span>
+        <span class="patent-meta">Chinese Patent Number: ZL202611399841.3 | Authorization Announcement Number: CN122884546A | Granted: 2026-11-17</span>
     </li>
 </ul>
 

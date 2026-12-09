@@ -269,7 +269,22 @@ lang: cn
         <span class="patent-title">模运算方法、装置及计算机设备</span>
         <span class="patent-authors">任奎，<strong>杨坤</strong>，李兆渊</span>
         <span class="patent-meta">专利号：ZL202611329773.3 | 授权公告号：CN122861724A | 授权日：2026-11-02</span>
-    </li>  
+    </li> 
+    <li>
+        <span class="patent-title">一种低资源消耗的AES-GCM认证加密方法及装置</span>
+        <span class="patent-authors"><strong>杨坤</strong>，李兆渊，余祥昆，任奎</span>
+        <span class="patent-meta">专利号：ZL202610094086.1 | 授权公告号：CN121567296A | 授权日：2026-11-09</span>
+    </li> 
+    <li>
+        <span class="patent-title">基于种子场景的自动驾驶仿真安全评估方法及系统</span>
+        <span class="patent-authors">王芳芳，<strong>杨坤</strong>，任奎</span>
+        <span class="patent-meta">专利号：ZL202611317559.6 | 授权公告号：CN122818744A | 授权日：2026-11-13</span>
+    </li> 
+    <li>
+        <span class="patent-title">缓存缺失回填方法、系统、计算机设备和存储介质</span>
+        <span class="patent-authors"><strong>杨坤</strong>，陈均浩，任奎</span>
+        <span class="patent-meta">专利号：ZL202611399841.3 | 授权公告号：CN122884546A | 授权日：2026-11-17</span>
+    </li>     
 </ul>
 
 ## 软著

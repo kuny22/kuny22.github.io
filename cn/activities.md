@@ -24,6 +24,10 @@ lang: cn
 
 <ol class="activity-list">
     <li>
+        <strong>智能车自动化合规评估与安全防御关键技术</strong>
+        <span class="talk-venue">The 10th CSN and 3rd ASCON Conference</span>
+    </li>
+    <li>
         <strong>智能车主动防御与安全评估关键技术研究</strong>
         <span class="talk-venue">AutoSec 2026第十届中国汽车网络安全周</span>
     </li>

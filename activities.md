@@ -45,6 +45,10 @@ lang: en
 
 <ol class="activity-list">
     <li>
+        <strong>Key Technologies for Automated Compliance Assessment and Security Defense of Intelligent Vehicles</strong>
+        <span class="talk-venue"> The 10th CSN and 3rd ASCON Conference</span>
+    </li> 
+    <li>
         <strong>Research on Key Technologies for Active Defense and Security Assessment of Intelligent Vehicles</strong>
         <span class="talk-venue">AutoSec 2026 10th AutoSec China Week</span>
     </li> 
